@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environnement
+.env
+.venv/
+venv/
+env/
+
+# Données générées (recréées par les scripts)
+data/
+
+# Claude Code (settings locaux)
+.claude/
+
+# Configs assistants IA
+.adal/
+.aider-desk/
+.augment/
+.bob/
+.codeartsdoer/
+.codebuddy/
+.codemaker/
+.codestudio/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.cursor/
+.devin/
+.factory/
+.forge/
+.goose/
+.iflow/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.rovodev/
+.scratch/
+.tabnine/
+.trae/
+.vibe/
+.windsurf/
+.zencoder/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Fonctionnalités en cours (pas encore prêtes)
+prediction.html
+scripts/predict.py
+
+# Fichiers locaux non publiables
+*.pdf
